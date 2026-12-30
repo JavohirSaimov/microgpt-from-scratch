@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "microgpt-from-scratch"
+version = "0.2.0"
+description = "An educational decoder-only language model built with PyTorch."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.5", "PyYAML>=6", "numpy>=1.26", "tokenizers>=0.20,<1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+demo = ["gradio>=5", "matplotlib>=3.8"]
+
+[tool.setuptools.packages.find]
+include = ["microgpt*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

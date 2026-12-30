@@ -1,0 +1,18 @@
+model:
+  vocab_size: 8192
+  context_length: 256
+  embedding_dim: 384
+  layers: 6
+  heads: 6
+  dropout: 0.0
+  architecture: modern
+  ffn_hidden_dim: 1024
+  fused_attention: true
+training:
+  steps: 1500
+  batch_size: 16
+  learning_rate: 0.0006
+  warmup_steps: 100
+  eval_interval: 150
+  eval_batches: 10
+  precision: bf16

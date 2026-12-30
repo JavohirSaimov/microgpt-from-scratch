@@ -1,0 +1,9 @@
+Prompt: Once upon a time, there was a little rabbit
+Sampling: temperature 0.8, top-k 40, top-p 0.92, maximum new tokens 120.
+The following is an actual generated sample from the trained 14M checkpoint.
+
+Once upon a time, there was a little rabbit. He was very hungry and wanted to explore the world. He wanted to know what was inside and he found an old house. He was so excited, he couldn't wait to tell her.
+Suddenly, a voice said, "Let's climb up the house." The rabbit agreed and started to walk. He was so excited that he ran around and down the path.
+The rabbit asked the rabbit, "What is that?" The rabbit replied, "It's a magic thing to do. Would you want to try it?" The rabbit was very surprised, so he said "Yes, I
+
+The generation ended at the 120-token limit.

@@ -1,0 +1,15 @@
+{
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "new_tokens": 128,
+  "parameters": 13776768,
+  "without_kv_cache": {
+    "seconds": 2.486345500103198,
+    "tokens_per_second": 51.48117990628705,
+    "peak_cuda_memory_mb": 94.31103515625
+  },
+  "with_kv_cache": {
+    "seconds": 2.4810582000063732,
+    "tokens_per_second": 51.59088972587229,
+    "peak_cuda_memory_mb": 89.62060546875
+  }
+}

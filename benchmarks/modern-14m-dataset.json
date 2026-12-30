@@ -1,0 +1,19 @@
+{
+  "dataset": "roneneldan/TinyStories",
+  "license": "CDLA-Sharing-1.0",
+  "tokenizer_vocab": 8192,
+  "train": {
+    "source": "https://huggingface.co/datasets/roneneldan/TinyStories/resolve/main/TinyStories-train.txt?download=true",
+    "bytes": 20971520,
+    "sha256_prefix": "3232df12d6bdd8f83071f0d8196ad10128624168e228aaf9a23f6a1f8431ee8a",
+    "stories": 23310,
+    "tokens": 5011545
+  },
+  "val": {
+    "source": "https://huggingface.co/datasets/roneneldan/TinyStories/resolve/main/TinyStories-valid.txt?download=true",
+    "bytes": 2097152,
+    "sha256_prefix": "734193bdb018bb706a5af89c8b423d5ebcbc170c0a6601239baedd4b62450cb7",
+    "stories": 2502,
+    "tokens": 494996
+  }
+}

@@ -1,0 +1,18 @@
+A language model reads a sequence of tokens and predicts the next token in the sequence. The prediction is a probability distribution.
+A feed forward network transforms each token representation independently. The activation function allows the network to learn nonlinear patterns.
+The tokenizer turns text into integers. Byte pair encoding combines frequent neighboring tokens to form reusable vocabulary entries.
+The training objective measures the difference between predicted probabilities and the correct next token. Backpropagation computes gradients through the model.
+A transformer uses self attention to exchange information across token positions. Causal attention prevents information from future positions from leaking into predictions.
+An optimizer updates parameters using their gradients. A learning rate schedule changes the update size throughout training.
+Each attention head projects a hidden state into queries, keys, and values. Similarity between queries and keys determines how values are combined.
+Validation uses held out examples to estimate generalization. Lower validation loss usually means that the model predicts the data more accurately.
+A residual connection adds the output of a layer to its original input. Layer normalization makes the hidden representation more stable.
+Perplexity is the exponential of average negative log likelihood. It summarizes the uncertainty of the language model on an evaluation corpus.
+During text generation the model chooses one token at a time. Temperature changes the sharpness of the probability distribution.
+Top k sampling restricts selection to the most probable candidates. Top p sampling selects candidates according to cumulative probability.
+The key value cache stores previous attention projections. Reusing cached projections can reduce work while a decoder generates text.
+A checkpoint records the model parameters and training state. A training process can resume from a checkpoint after an interruption.
+A benchmark measures the behavior of a trained model. Reports should include hardware, model size, precision, and generation settings.
+A research experiment should be reproducible. Record the configuration, random seed, training data, and evaluation procedure.
+A compact model makes architecture experiments affordable. Bigger models need more compute and memory to learn complex patterns.
+The goal of this tiny demonstration is to exercise the training pipeline. A larger, diverse, licensed corpus is needed to learn useful general language.
